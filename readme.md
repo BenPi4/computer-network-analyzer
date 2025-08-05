@@ -50,7 +50,7 @@ add_executable(NetworkProject
 )
 ```
 
-If you accidentally have `main.cpp`, delete it and replace with `main.c`.
+Note: If your CLion project contains a default main.cpp file, make sure to remove it and use your actual main.c instead.
 
 ---
 
