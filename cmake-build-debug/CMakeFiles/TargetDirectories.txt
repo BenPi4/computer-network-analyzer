@@ -1,0 +1,3 @@
+/Users/benpitkovsky/Desktop/מדעי המחשב/סמסטר 2/פרויקט מדמח/cmake-build-debug/CMakeFiles/NetworkProject.dir
+/Users/benpitkovsky/Desktop/מדעי המחשב/סמסטר 2/פרויקט מדמח/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/benpitkovsky/Desktop/מדעי המחשב/סמסטר 2/פרויקט מדמח/cmake-build-debug/CMakeFiles/rebuild_cache.dir
