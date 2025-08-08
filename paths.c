@@ -1,3 +1,5 @@
+#include <stdio.h>
+#include <stdlib.h>
 #include "paths.h"
 
 // Builds an adjacency list (as EdgeList array) from the given Prim tree.

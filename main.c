@@ -1,3 +1,4 @@
+#include <stdio.h>
 #include "network.h"
 #include "prim.h"
 #include "paths.h"

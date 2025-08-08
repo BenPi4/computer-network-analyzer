@@ -1,3 +1,6 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <limits.h>
 #include "prim.h"
 
 // Builds the Minimum Spanning Tree (MST) of the given network using Prim's algorithm.

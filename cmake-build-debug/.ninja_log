@@ -1,3 +1,12 @@
 # ninja log v6
-1	403	1754376673950284470	CMakeFiles/_.dir/main.cpp.o	a9165207c3be5503
 405	437	1754376674353429878	_	535999c8750b9924
+1	403	1754376673950284470	CMakeFiles/_.dir/main.cpp.o	a9165207c3be5503
+1	47	1754661802966685530	build.ninja	8bd6dd3a2e313f12
+0	31	1754661802972843774	CMakeFiles/NetworkProject.dir/main.c.o	26da3a4beb6bc777
+0	39	1754662036492438095	CMakeFiles/NetworkProject.dir/main.c.o	26da3a4beb6bc777
+1	45	1754662036492847806	CMakeFiles/NetworkProject.dir/network.c.o	2061edea77abf6b9
+1	47	1754662036493043723	CMakeFiles/NetworkProject.dir/paths.c.o	e4dcbc6440bf9abf
+1	47	1754662036493137391	CMakeFiles/NetworkProject.dir/routing.c.o	de28ce427e82045b
+1	41	1754662077674974653	CMakeFiles/NetworkProject.dir/prim.c.o	d92d84b5d2552928
+1	24	1754662112223367378	CMakeFiles/NetworkProject.dir/free.c.o	deccfb3fdb16ea49
+25	55	1754662112247100007	NetworkProject	11e3deacc6253582

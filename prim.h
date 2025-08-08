@@ -1,5 +1,6 @@
 #pragma once
 
+#include <stdbool.h>
 #include "base.h"
 
 typedef struct {
